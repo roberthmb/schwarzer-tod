@@ -1,170 +1,73 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Der Schwarze Tod – Europa 1347–1353</title>
-<script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Der Schwarze Tod – Katastrophe oder Neuanfang?</title>
+<meta name="claude:search" content="Infowebsite zum Schwarzen Tod (Pest 1347–1353) als Geschichts-Forschungsprojekt der Klasse 11. Sie geht der Forschungsfrage nach, ob die Pandemie nur Katastrophe oder auch Neuanfang war. Dunkelgrünes, neumorphes Design mit Zeitleiste, drei Perspektiven, Forschungsdebatte und Quellenverzeichnis.">
 <style>
-:root{--alab:#E9E0CF;--gold:#BA9B5F;--sage:#5E775E;--sage-d:#435643;--forest:#132B23;
---bg:#E9E0CF;--tx:#132B23;--mut:#435643;--card:#E9E0CF;--nav:rgba(233,224,207,.85);--fx:#435643;
---sl:rgba(255,252,244,.85);--sd:rgba(19,43,35,.2);--r:22px;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E211A;--tx:#E9E0CF;--mut:#BA9B5F;--card:#132B23;--nav:rgba(14,33,26,.85);--fx:#BA9B5F;--sl:rgba(94,119,94,.16);--sd:rgba(0,0,0,.5)}}
-:root[data-theme="dark"]{--bg:#0E211A;--tx:#E9E0CF;--mut:#BA9B5F;--card:#132B23;--nav:rgba(14,33,26,.85);--fx:#BA9B5F;--sl:rgba(94,119,94,.16);--sd:rgba(0,0,0,.5)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
-body{margin:0;background:var(--bg);color:var(--tx);font:400 1rem/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--nav);backdrop-filter:blur(14px)}
-:focus-visible{outline:3px solid var(--fx);outline-offset:3px}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--nav);backdrop-filter:blur(14px);display:flex;gap:4px;overflow-x:auto;white-space:nowrap;padding:10px 14px;justify-content:center}
-nav a{color:var(--tx);text-decoration:none;font-size:.85rem;font-weight:500;padding:8px 12px;border-radius:12px}
-nav a:hover{box-shadow:inset 2px 2px 6px var(--sd),inset -2px -2px 6px var(--sl)}
-.hero{background:radial-gradient(ellipse at 75% 20%,rgba(186,155,95,.22),transparent 55%),#132B23;color:#E9E0CF;min-height:88svh;display:flex;align-items:center;position:relative;overflow:hidden}
-.hero svg{position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:min(70vw,620px);opacity:.3}
-.hero .in{position:relative;max-width:1040px;margin:auto;padding:80px 22px;width:100%}
-.hero h1{font-size:clamp(2.7rem,10vw,6.4rem);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 14px}
-.hero h2{color:var(--gold);font-weight:600;font-size:clamp(1.2rem,3.4vw,1.8rem);margin:0 0 22px;letter-spacing:.02em}
-.hero p{max-width:560px;font-size:1.1rem;opacity:.92;margin:0 0 10px}
-.hero small{display:block;opacity:.75;margin:22px 0 34px}
-.btn{display:inline-block;background:var(--gold);color:#132B23;font:600 1rem Inter,sans-serif;padding:15px 30px;border-radius:999px;border:0;text-decoration:none;cursor:pointer;box-shadow:7px 7px 16px rgba(0,0,0,.4),-5px -5px 14px rgba(94,119,94,.25);transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}.btn:active{box-shadow:inset 3px 3px 8px rgba(19,43,35,.4)}
-.wrap{max-width:1040px;margin:auto;padding:92px 22px 20px}
-.lb{color:var(--mut);font-weight:600;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
-h2.t{font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.1;letter-spacing:-.025em;font-weight:700;margin:0 0 14px}
-.lead{max-width:640px;color:var(--mut);margin:0 0 34px}
-.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.card{background:var(--card);border-radius:var(--r);padding:26px;box-shadow:9px 9px 20px var(--sd),-9px -9px 20px var(--sl)}
-.card h3{margin:0 0 8px;font-size:1.2rem;letter-spacing:-.01em}.card p{margin:0}
-.bar{width:36px;height:3px;background:var(--gold);border-radius:3px;margin-bottom:16px}
-.q{font-size:.72rem;color:var(--mut);text-decoration:none;font-weight:600;margin-left:2px;vertical-align:super}
-.q:hover{text-decoration:underline}
-.tl{display:flex;gap:14px;overflow-x:auto;padding:16px 8px 26px}
-.st{flex:1 0 112px;border:0;background:var(--card);color:var(--tx);border-radius:18px;padding:16px 12px;font:600 1rem Inter,sans-serif;cursor:pointer;box-shadow:7px 7px 15px var(--sd),-7px -7px 15px var(--sl);transition:box-shadow .25s}
-.st small{display:block;font-weight:400;font-size:.76rem;color:var(--mut);margin-top:4px}
-.st[aria-pressed="true"]{box-shadow:inset 5px 5px 11px var(--sd),inset -5px -5px 11px var(--sl);border-bottom:3px solid var(--gold)}
-.tag{display:inline-block;font-size:.74rem;font-weight:600;color:var(--mut);padding:5px 12px;border-radius:999px;box-shadow:inset 2px 2px 5px var(--sd),inset -2px -2px 5px var(--sl);margin-bottom:12px}
-.rb{all:unset;display:block;cursor:pointer;width:100%;position:relative;padding-right:36px}
-.rb:focus-visible{outline:3px solid var(--fx);outline-offset:6px;border-radius:8px}
-.rb .n{color:var(--mut);font-weight:700;font-size:.8rem;letter-spacing:.1em}
-.rb h3{margin:6px 0 8px}.rb p{color:var(--mut)}
-.pl{position:absolute;right:0;top:0;font-size:1.5rem;transition:transform .3s;color:var(--mut)}
-.rb[aria-expanded="true"] .pl{transform:rotate(45deg)}
-.rd{margin-top:18px;padding-top:16px;border-top:1px solid var(--sd);animation:fd .45s ease}
-.rd p{margin:0 0 12px;font-size:.95rem}.rd b{color:var(--mut);display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
-@keyframes fd{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-.seg{display:inline-flex;padding:6px;border-radius:999px;box-shadow:inset 4px 4px 10px var(--sd),inset -4px -4px 10px var(--sl);margin-bottom:26px}
-.seg button{border:0;background:none;color:var(--tx);font:600 1rem Inter,sans-serif;padding:11px 30px;border-radius:999px;cursor:pointer;transition:.25s}
-.seg button[aria-pressed="true"]{background:var(--forest);color:#E9E0CF;box-shadow:4px 4px 10px var(--sd)}
-.row{margin-bottom:22px}.row .card{animation:fd .45s ease}
-.gr{margin-top:14px;padding:12px 16px;border-radius:14px;font-size:.88rem;color:var(--mut);box-shadow:inset 3px 3px 7px var(--sd),inset -3px -3px 7px var(--sl)}
-.gr b{color:var(--tx)}
-.fq{background:var(--forest);color:#E9E0CF;border-radius:28px;padding:clamp(28px,6vw,60px);margin-bottom:26px}
-.fq .lb{color:var(--gold)}.fq h2{font-size:clamp(1.5rem,4vw,2.5rem);line-height:1.2;margin:0;letter-spacing:-.02em;font-weight:700}
-ol.src{list-style:none;padding:0;margin:0;display:grid;gap:16px}
-ol.src li{background:var(--card);border-radius:18px;padding:18px 22px;box-shadow:6px 6px 14px var(--sd),-6px -6px 14px var(--sl);display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
-ol.src .no{font-weight:700;color:var(--mut)}ol.src a{color:var(--tx);font-weight:500;word-break:break-word}
-ol.src small{grid-column:2;color:var(--mut)}
-footer{text-align:center;color:var(--mut);font-size:.85rem;padding:60px 22px 70px}
-.js .rv{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}.js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.rd,.row .card{animation:none}}
-</style>
-</head>
-<body>
-<nav aria-label="Hauptnavigation">
-<a href="#start">Start</a><a href="#pest">Die Pest</a><a href="#ausbreitung">Ausbreitung</a><a href="#reaktionen">Reaktionen</a><a href="#vergleich">Damals &amp; heute</a><a href="#fazit">Fazit</a><a href="#quellen">Quellen</a>
-</nav>
-
-<header class="hero" id="start">
-<svg viewBox="0 0 400 400" fill="none" stroke="#BA9B5F" stroke-width="1.2" aria-hidden="true"><circle cx="200" cy="200" r="60"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="160"/><circle cx="200" cy="200" r="195"/><path d="M60 300 Q200 120 340 160" stroke-dasharray="4 6"/><circle cx="60" cy="300" r="5" fill="#BA9B5F"/><circle cx="200" cy="190" r="5" fill="#BA9B5F"/><circle cx="340" cy="160" r="5" fill="#BA9B5F"/></svg>
-<div class="in">
-<h1>DER SCHWARZE TOD</h1>
-<h2>Europa 1347–1353</h2>
-<p>Eine Epidemie, die Millionen Menschen das Leben kostete und Europas Gesellschaft tiefgreifend veränderte. Was können wir heute daraus lernen?</p>
-<small>„Ein historisches Forschungsprojekt von Anton, Robert &amp; Joshua“</small>
-<a class="btn" href="#pest">Geschichte entdecken</a>
-</div>
-</header>
-
+:root{--bg:#0b100d;--pn:#101713;--hi:#17211b;--lo:#060908;--tx:#e6ede8;--mu:#93a39a;--gr:#7fd1a0;--am:#d2a85a;--rd:#c0584a;--r:24px;--sh:9px 9px 20px var(--lo),-7px -7px 18px var(--hi);--si:inset 6px 6px 14px var(--lo),inset -5px -5px 12px var(--hi)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Helvetica,Arial,sans-serif;padding-top:env(safe-area-inset-top,0)}
+nav{position:sticky;top:0;z-index:9;display:flex;gap:6px;overflow-x:auto;padding:12px max(18px,env(safe-area-inset-left));background:rgba(11,16,13,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid #ffffff10}
+nav b{margin-right:auto;white-space:nowrap;font-weight:600;letter-spacing:-.01em;padding:6px 8px}nav a{color:var(--mu);text-decoration:none;font-size:14px;padding:6px 13px;border-radius:99px;white-space:nowrap}nav a:hover{color:var(--gr);box-shadow:var(--si)}
+main{max-width:1040px;margin:0 auto;padding:0 20px}section{padding:72px 0 8px}
+h1{font-size:clamp(2.6rem,8vw,5.4rem);line-height:1;letter-spacing:-.04em;margin:0 0 22px;font-weight:700}h1 em{font-style:normal;color:var(--gr)}
+h2{font-size:clamp(1.8rem,4.5vw,2.8rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px}h3{margin:0 0 8px;font-size:1.15rem;letter-spacing:-.01em}
+.k{color:var(--am);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
+.hero{padding-top:80px;min-height:78vh;display:grid;align-content:center}.hero p{max-width:620px;color:var(--mu);font-size:1.2rem}
+.q{margin-top:34px;padding:26px 30px;border-radius:var(--r);box-shadow:var(--sh);background:var(--pn);max-width:700px;border-left:3px solid var(--am)}.q span{display:block;color:var(--mu);font-size:13px;margin-top:10px}
+.q strong{font-size:1.35rem;line-height:1.35;letter-spacing:-.015em}
+.nums{display:flex;flex-wrap:wrap;gap:18px;margin:44px 0 0}.nums div{flex:1 1 150px;padding:18px 20px;border-radius:20px;box-shadow:var(--si)}.nums b{display:block;font-size:2rem;letter-spacing:-.03em;color:var(--gr)}.nums small{color:var(--mu);line-height:1.35;display:block}
+.tl{position:relative;margin:34px 0 0;padding-left:30px}.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:3px;border-radius:3px;box-shadow:var(--si)}
+.tl div{position:relative;margin-bottom:22px}.tl div:before{content:"";position:absolute;left:-30px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);box-shadow:var(--sh);border:3px solid var(--gr)}.tl .x:before{border-color:var(--rd)}.tl .y:before{border-color:var(--am)}
+.tl b{font-size:1.05rem}.tl p{margin:2px 0 0;color:var(--mu)}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;margin-top:30px}.grid .w{grid-column:1/-1}
+.card{padding:28px;border-radius:var(--r);background:var(--pn);box-shadow:var(--sh)}.card p{color:#c3cfc8;margin:.5em 0}
+.card.in{box-shadow:var(--si);background:transparent}.tag{display:inline-block;font-size:12px;padding:3px 11px;border-radius:99px;box-shadow:var(--si);color:var(--gr);margin-bottom:12px}.tag.r{color:var(--rd)}.tag.a{color:var(--am)}
+.pull{font-size:1.5rem;letter-spacing:-.02em;line-height:1.3;margin:0 0 6px}
+.c{color:var(--gr);text-decoration:none;font-size:.72em;vertical-align:super;margin-left:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:11px 10px;border-bottom:1px solid #ffffff12;vertical-align:top}th{color:var(--mu);font-weight:500;font-size:13px}
+.src{padding:0;list-style:none;counter-reset:s}.src li{padding:12px 0 12px 44px;position:relative;border-bottom:1px solid #ffffff10;font-size:14.5px;color:#c3cfc8;word-break:break-word}.src li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;box-shadow:var(--si);display:grid;place-items:center;font-size:12px;color:var(--gr)}.src a{color:var(--gr);display:block;font-size:13px}
+footer{padding:50px 0 calc(50px + env(safe-area-inset-bottom,0));color:var(--mu);font-size:14px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}section{padding-top:54px}}
+</style></head><body>
+<nav><b>Der Schwarze Tod</b><a href="#frage">Frage</a><a href="#verlauf">Verlauf</a><a href="#perspektiven">Perspektiven</a><a href="#debatte">Debatte</a><a href="#fazit">Fazit</a><a href="#quellen">Quellen</a></nav>
 <main>
-<section class="wrap rv" id="pest"><p class="lb">01 · Grundlagen</p><h2 class="t">Was war die Pest?</h2><p class="lead">Krankheit und Pandemie sind nicht dasselbe. Drei Fakten vorweg.</p><div class="grid" id="c1"></div></section>
+<section class="hero" id="frage"><div class="k">Geschichte · Klasse 11 · Forschungsprojekt</div>
+<h1>Katastrophe<br>oder <em>Neuanfang</em>?</h1>
+<p>1347 bis 1353 starb in Europa ein riesiger Teil der Bevölkerung. Wir fragen nicht, <i>ob</i> das schlimm war, sondern: Was hat die Pest mit der Gesellschaft gemacht – und für wen?</p>
+<div class="q"><strong>Forschungsfrage: War der Schwarze Tod für Europa vor allem eine Katastrophe – oder der Beginn einer neuen Zeit?</strong><span>Heute erleben wir Pandemien als Auslöser für Streit über Freiheit, Schuld und Gerechtigkeit. Diese Fragen gab es schon 1348.</span></div>
+<div class="nums"><div><b>bis 50 Mio.</b><small>Tote in Europa und im Mittelmeerraum<a class="c" href="#q4">[4]</a></small></div><div><b>≈ 50 %</b><small>Bevölkerungsverlust laut einer Schätzung<a class="c" href="#q5">[5]</a></small></div><div><b>1338</b><small>früheste genetisch belegte Stämme, Kirgistan<a class="c" href="#q2">[2]</a></small></div><div><b>1377</b><small>erste Quarantäne-Verordnung, Ragusa<a class="c" href="#q12">[12]</a></small></div></div></section>
 
-<section class="wrap rv" id="ausbreitung"><p class="lb">02 · Ausbreitung</p><h2 class="t">Von Zentralasien bis Mitteleuropa</h2><p class="lead">Tippe auf eine Station. Jede ist als „belegt“ oder „Rekonstruktion“ gekennzeichnet.</p>
-<div class="tl" id="tl" role="group" aria-label="Zeitstrahl"></div>
-<div class="card" id="tp" aria-live="polite"></div></section>
+<section id="verlauf"><div class="k">Verlauf</div><h2>Von Kirgistan nach Europa</h2>
+<div class="tl">
+<div><b>1338/39 · Issyk-Kul, Kirgistan</b><p>Auf Friedhöfen starben Menschen laut Grabsteinen an einer „Seuche“. In den Zähnen von Bestatteten fand man Pest-DNA; der Stamm steht am Anfang der Linie, aus der der Schwarze Tod hervorging.<a class="c" href="#q1">[1]</a><a class="c" href="#q2">[2]</a> Die Forschung mahnt, daraus keinen exakten „Geburtsort“ abzuleiten.<a class="c" href="#q3">[3]</a></p></div>
+<div><b>1347 · Mittelmeer</b><p>Die Pest erreicht über Handelsschiffe aus dem Gebiet der Goldenen Horde am Schwarzen Meer das Mittelmeer.<a class="c" href="#q2">[2]</a> In Europa dauert die Welle von 1346 bis 1353.<a class="c" href="#q2">[2]</a></p></div>
+<div class="x"><b>1348/49 · Verfolgung</b><p>Juden werden der Brunnenvergiftung beschuldigt; es beginnen Pogrome, am 14. Februar 1349 wird die Gemeinde in Straßburg ausgelöscht.<a class="c" href="#q6">[6]</a><a class="c" href="#q7">[7]</a></p></div>
+<div class="y"><b>1349 · 1351 · England</b><p>Verordnung und Statute of Labourers: Löhne sollen auf dem Stand vor der Pest eingefroren werden.<a class="c" href="#q9">[9]</a><a class="c" href="#q10">[10]</a></p></div>
+<div><b>1377 · Ragusa (Dubrovnik)</b><p>Der Große Rat verfügt 30 Tage Isolation für Ankommende aus Pestgebieten – die erste bekannte staatliche Quarantäne.<a class="c" href="#q12">[12]</a><a class="c" href="#q13">[13]</a></p></div>
+<div class="y"><b>1381 · England</b><p>Bauernaufstand. Die Arbeitsgesetze gelten als einer von mehreren Auslösern.<a class="c" href="#q17">[17]</a></p></div></div></section>
 
-<section class="wrap rv" id="reaktionen"><p class="lb">03 · Reaktionen</p><h2 class="t">Wie reagierten die Menschen?</h2><p class="lead">Drei Perspektiven. Aufklappen zeigt, was belegt ist, was damals geglaubt wurde und wie die Forschung heute urteilt.</p><div class="grid" id="c2"></div></section>
+<section id="perspektiven"><div class="k">Drei Blickwinkel</div><h2>Wer gewann, wer verlor?</h2>
+<p style="color:var(--mu);max-width:640px">Die Antwort hängt davon ab, wen man fragt. Die drei Perspektiven kommen zu sehr unterschiedlichen Ergebnissen.</p>
+<div class="grid">
+<div class="card"><span class="tag a">Arbeit &amp; Besitz</span><h3>Überlebende Arbeiter gegen Grundherren</h3>
+<p>Weil viele Arbeitskräfte starben, wurden die Überlebenden knapp und konnten mehr verlangen. Der englische König reagierte mit Zwang: Löhne sollten auf dem Niveau von 1346 bleiben, Arbeitssuchende durften nicht frei wechseln.<a class="c" href="#q9">[9]</a><a class="c" href="#q10">[10]</a></p>
+<p>Die Realität war weniger eindeutig. Eine Studie zu Landarbeitern auf englischen Gütern findet eine nur moderate Verbesserung der Bedingungen, keinen plötzlichen Sprung.<a class="c" href="#q11">[11]</a></p></div>
+<div class="card in"><p class="pull">Gewinner? Teilweise. Die Elite wehrte sich mit Gesetzen.</p><p>Der Konflikt um Löhne und Freiheit blieb ungelöst und entlud sich 1381.<a class="c" href="#q17">[17]</a></p></div>
+<div class="card in"><p class="pull">Sündenböcke: Die Krise machte Menschen nicht klüger, sondern gewalttätiger.</p></div>
+<div class="card"><span class="tag r">Verfolgung</span><h3>Jüdische Gemeinden</h3>
+<p>Ihnen wurde vorgeworfen, Brunnen vergiftet zu haben. Die „Geständnisse“ wurden unter Folter erzwungen.<a class="c" href="#q6">[6]</a> Viele Pogrome geschahen schon Wochen oder Monate, bevor die Pest den Ort erreichte.<a class="c" href="#q7">[7]</a> Der Kölner Rat warnte am 12. Januar 1349 Straßburg vor einer Eskalation und erinnerte daran, dass die Juden durch Schutzbriefe geschützt seien.<a class="c" href="#q14">[14]</a></p>
+<p>Auch Geld spielte eine Rolle: Schuldner profitierten, wenn ihre Gläubiger starben.<a class="c" href="#q8">[8]</a></p></div>
+<div class="card w"><span class="tag">Staat &amp; Stadt</span><h3>Ragusa erfindet die Quarantäne</h3>
+<p>Ragusa gilt als erste Regierung, die Isolation gesetzlich anordnete – obwohl niemand Bakterien kannte.<a class="c" href="#q12">[12]</a> Hintergrund war auch der Handel: Die Stadt wollte ihren Hafen offen halten.<a class="c" href="#q13">[13]</a> Später wurden Beamte zur Durchsetzung eingesetzt (1390).<a class="c" href="#q12">[12]</a></p></div></div></section>
 
-<section class="wrap rv" id="vergleich"><p class="lb">04 · Damals und heute</p><h2 class="t">Was lässt sich vergleichen?</h2><p class="lead">Wechsle die Zeit. Unter jedem Punkt steht, wo der Vergleich an Grenzen stößt.</p>
-<div class="seg" role="group" aria-label="Zeitraum wählen"><button type="button" data-e="d" aria-pressed="true">Damals</button><button type="button" data-e="h" aria-pressed="false">Heute</button></div>
-<div id="cmp"></div></section>
+<section id="debatte"><div class="k">Streit der Forschung</div><h2>Wendepunkt – aber wohin?</h2>
+<div class="card" style="margin-top:26px"><p>Einige Wirtschaftshistoriker sehen im Schwarzen Tod einen Schlüssel für Europas späteren Aufstieg, etwa Epstein, Clark sowie Voigtländer und Voth.<a class="c" href="#q4">[4]</a> Alfani nennt diese Hypothese allerdings „höchst spekulativ“ und weist darauf hin, dass die Folgen ungleich verteilt waren: In Ägypten brach die Landwirtschaft ein.<a class="c" href="#q5">[5]</a></p>
+<table><tr><th>Position</th><th>Argument</th></tr>
+<tr><td>Wendepunkt</td><td>Knappe Arbeit, höhere Löhne, neue Märkte und Techniken.<a class="c" href="#q4">[4]</a></td></tr>
+<tr><td>Skeptisch</td><td>Clark sieht Verbesserungen in der Landwirtschaft erst ab Mitte des 16. Jahrhunderts.<a class="c" href="#q16">[16]</a></td></tr>
+<tr><td>Ungleich</td><td>Westeuropa und Nordafrika erlebten unterschiedliche Entwicklungen.<a class="c" href="#q5">[5]</a></td></tr></table></div></section>
 
-<section class="wrap rv" id="fazit"><p class="lb">05 · Forschungsfrage</p>
-<div class="fq"><p class="lb">Unsere Forschungsfrage</p><h2>Was können wir aus dem gesellschaftlichen Umgang mit der Pest in Europa zwischen 1347 und 1353 für heutige Epidemien lernen – und wo liegen die Grenzen dieses Vergleichs?</h2></div>
-<div class="grid" id="c3"></div></section>
+<section id="fazit"><div class="k">Antwort</div><h2>Beides – und das ist keine Ausflucht</h2>
+<div class="card" style="margin-top:24px"><p>Kurzfristig war der Schwarze Tod eine Katastrophe: Millionen Tote und eine Welle von Gewalt gegen Juden, die ohne Beweise begann. Langfristig veränderte er Arbeit und Gesundheitspolitik: Löhne, Machtverhältnisse und die Idee staatlicher Quarantäne. Ob daraus „Fortschritt“ wurde, hängt davon ab, wen man fragt und welches Land man betrachtet.</p>
+<p>Unser Ergebnis: Eine Pandemie zwingt Gesellschaften zu Entscheidungen. Die Vernunft von Ragusa und die Gewalt von Straßburg fanden im selben Jahrzehnt statt.</p></div></section>
 
-<section class="wrap rv" id="quellen"><p class="lb">06 · Quellen</p><h2 class="t">Woher wir es wissen</h2><p class="lead">Nummern im Text verweisen auf diese Liste. Abruf der Webquellen: 20.11.2026.</p><ol class="src" id="src"></ol></section>
-</main>
-<footer>Historisches Forschungsprojekt · Anton, Robert &amp; Joshua · Abgabe 18.12.2026<br>Gestaltung und Zeichnung: eigene Arbeit. Keine historischen Abbildungen verwendet.</footer>
-
-<script>
-const q=(...n)=>n.map(x=>`<a class="q" href="#quellen" aria-label="Quelle ${x}">[${x}]</a>`).join('');
-const $=s=>document.querySelector(s);
-const C1=[
-['Erreger &amp; Übertragung',`Die Pest ist eine Infektionskrankheit, ausgelöst durch das Bakterium <i>Yersinia pestis</i>${q(1,9)}. Die Beulenpest wird meist durch Flohstiche übertragen, die Lungenpest per Tröpfchen von Mensch zu Mensch${q(8)}.`],
-['Zeitraum',`„Pest“ ist die Krankheit, „Schwarzer Tod“ die Pandemie des 14. Jahrhunderts. Je nach Studie reicht sie von 1346/47 bis 1351–1353${q(1,3,11)}. Sie war der Beginn einer Pestpandemie, die sich über Jahrhunderte zog${q(11)}.`],
-['Ausmaß',`Schätzungen nennen 30–50 % der europäischen Bevölkerung${q(1)}. Doch die Sterblichkeit war regional sehr verschieden, in manchen Gebieten kaum messbar${q(3)}. Absolute Opferzahlen bleiben unsicher.`]];
-const T=[
-{y:'1338/39',l:'Zentralasien',g:'Rekonstruktion',h:'Epidemie am Yssykköl',d:`Grabsteine nennen für 1338/39 eine „Seuche“. Erbgutanalysen belegen <i>Y. pestis</i>; der Stamm steht am Anfang der späteren Diversifizierung${q(2)}. Dass dies die Quelle des Schwarzen Todes war, ist eine Rekonstruktion; ältere Thesen nannten China${q(2)}.`},
-{y:'1347',l:'Mittelmeer',g:'belegt',h:'Schiffe bringen die Pest nach Sizilien',d:`Handelsschiffe aus dem Gebiet der Goldenen Horde bringen die Pest 1347 ins Mittelmeer${q(11)}. Sizilien gilt als erste Station${q(5)}.`},
-{y:'1348',l:'Italien, Frankreich, Spanien',g:'belegt',h:'Städte verlieren große Teile ihrer Bevölkerung',d:`Genua, Venedig und Florenz werden stark getroffen, danach Frankreich und Spanien${q(5)}. In London sterben Menschen 1348–1350; ihre Gräber lieferten das Erbgut des Erregers${q(1)}. Im Oktober 1348 legt die Pariser Medizinfakultät ihr Gutachten vor${q(6)}.`},
-{y:'1349',l:'Alpen, Mitteleuropa',g:'belegt, Zahlen unsicher',h:'Pest und Pogrome',d:`Von Nordostitalien über die Alpen nach Österreich und Mitteleuropa${q(5)}. Zugleich Verfolgungen von Jüdinnen und Juden, etwa in Straßburg am 14. Februar 1349. Angaben zur Zahl der Opfer schwanken stark${q(4)}.`},
-{y:'1350–53',l:'Ausklingen',g:'Datierung je nach Quelle',h:'Die erste Welle endet',d:`Je nach Studie endet der Schwarze Tod 1351, 1352 oder 1353${q(1,3,11)}. Wir verwenden den Rahmen 1347–1353. Die Pest kehrt über Jahrhunderte wieder${q(11)}.`}];
-const R=[
-{t:'Medizin &amp; Unwissenheit',s:'Was wusste man – und was glaubte man?',d:`<p><b>Zeitgenössische Vorstellung</b>Krankheit galt als Folge verdorbener Luft („Miasma“) und der Sterne. Das Pariser Gutachten vom Oktober 1348, im Auftrag König Philipps VI., nennt eine Planetenkonjunktion vom 20. März 1345${q(6)}.</p><p><b>Belegt</b>Die Medizin war gegen die Pest machtlos; Schutz bot nur das Meiden von Kranken und Waren${q(5)}. Der Erreger wurde erst im 19. Jahrhundert entdeckt${q(9)}.</p><p><b>Unsere Einordnung</b>Die Gelehrten dachten folgerichtig, nur innerhalb eines anderen Weltbildes.</p>`},
-{t:'Religion, Angst &amp; Ausgrenzung',s:'Wie aus Gerüchten Gewalt wurde',d:`<p><b>Zeitgenössische Vorstellung</b>Die Pest galt als Strafe Gottes; Medizin, Astrologie und Religion standen nebeneinander${q(6)}. Das Gerücht, Juden hätten Brunnen vergiftet, war eine falsche Beschuldigung, „Geständnisse“ wurden durch Folter erpresst${q(4)}.</p><p><b>Belegt</b>Verfolgungen 1348–1351 in vielen Städten${q(4)}. Papst Clemens VI. wies die Beschuldigung am 6. Juli und 26. September 1348 zurück; die Bullen blieben weitgehend wirkungslos${q(7)}. Teils begann die Gewalt, bevor die Pest ankam${q(4)}.</p><p><b>Forschung heute</b>Offen ist, wer die Gewalt anordnete und warum: Angst, Machtkämpfe oder Schulden${q(4)}. Fest steht: Die Anschuldigung war haltlos.</p>`},
-{t:'Obrigkeit &amp; Gegenmaßnahmen',s:'Was taten Städte und Herrscher?',d:`<p><b>Belegt</b>Erste organisierte Gesundheitsreaktionen fallen in die Epidemie von 1347–1352${q(5)}. Herrscher holten Gutachten ein, etwa Philipp VI. in Paris${q(6)}.</p><p><b>Nicht 1347–1353</b>Quarantäne im engeren Sinn kam später: 1377 in Dubrovnik (zunächst 30 Tage), das erste Pestlazarett 1423 in Venedig${q(5)}.</p><p><b>Forschung heute</b>Ohne Wissen über Erreger und Überträger blieb die Wirkung begrenzt${q(5)}.</p>`}];
-const D=[
-['Wissen &amp; Krankheitsverständnis',`Krankheit galt als Folge verdorbener Luft, ungünstiger Sterne oder göttlicher Strafe${q(6)}. Den Erreger kannte niemand, Behandlungen gab es kaum${q(5)}.`,`Erreger, Überträger und Erbgut sind erforscht${q(1,8)}. Pest ist mit Antibiotika behandelbar, wenn früh erkannt. Unbehandelt liegt die Letalität der Beulenpest bei 30–60 %, Lungenpest ist unbehandelt stets tödlich${q(8)}.`,`Ein heutiger Vergleichsfall wie COVID-19 ist eine Viruserkrankung mit anderen Übertragungswegen${q(10)}. Gleiche Kategorie „Epidemie“ heißt nicht gleiche Krankheit.`],
-['Informationen, Gerüchte &amp; Ängste',`Nachrichten reisten mit Händlern und Briefen. Aus Angst wuchs das erfundene Gerücht der Brunnenvergiftung und führte zu Pogromen${q(4)}.`,`Die WHO spricht von einer „Infodemie“, einer Überfülle an Informationen, teils falsch${q(10)}. Falschinformationen können Stigmatisierung und Diskriminierung verstärken${q(10)}.`,`Gemeinsam ist das Muster der Schuldzuweisung. Verschieden sind Tempo und Reichweite. 1348/49 stoppten Obrigkeiten die Gewalt nicht immer${q(4,7)}.`],
-['Maßnahmen &amp; Reaktionen',`Schutz hieß: Kranke und Waren meiden${q(5)}. Systematische Quarantäne entstand erst 1377 und 1423${q(5)}, also nach dem Schwarzen Tod.`,`Lungenpest-Patienten werden isoliert, Kontaktpersonen erhalten vorbeugend Antibiotika${q(8)}. Die Behandlung folgt dem Stand der Forschung${q(9)}.`,`Auch heute können Schutzmaßnahmen Misstrauen und Ausgrenzung auslösen; diese Schattenseite der Quarantäne ist seit dem Schwarzen Tod bekannt${q(5)}. Maßnahmen von 1377 lassen sich dennoch nicht auf heute übertragen.`]];
-const F=[
-['Was wir lernen können',`Schuldzuweisung ist kein Naturgesetz der Angst: Die Gewalt von 1348–1351 hatte Anordnende und Motive${q(4)} und begann teils vor der Pest${q(4)}. Heute hilft es, Gerüchte früh einzuordnen und Minderheiten zu schützen${q(10)}.`],
-['Was am Vergleich problematisch ist',`Pest und heutige Epidemien teilen ein Wort, nicht die Ursache: Erreger, Übertragung, Behandelbarkeit und Gesellschaft unterscheiden sich stark${q(8,10)}. Auch alte Todeszahlen taugen nicht als Prognose, die Sterblichkeit war regional verschieden${q(3)}.`],
-['Unser Urteil',`Die Pest liefert keine Anleitung für heute, aber gute Fragen: Wer wird beschuldigt? Welches Wissen fehlt? Wer schützt Betroffene und wer nicht? Vergleichen hilft, Gleichsetzen führt in die Irre.`]];
-const S=[
-['Bos, K. I. et al. (2011): A draft genome of Yersinia pestis from victims of the Black Death. Nature 478, 506–510.','https://doi.org/10.1038/nature10549','Erreger in Londoner Opfern 1348–1350; Schätzung 30–50 %'],
-['Spyrou, M. A. et al. (2022): The source of the Black Death in fourteenth-century central Eurasia. Nature 606, 718–724.','https://doi.org/10.1038/s41586-022-04800-3','Epidemie 1338/39, Ursprungsthese Zentralasien'],
-['Izdebski, A. et al. (2022): Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic. Nature Ecology &amp; Evolution 6, 297–306.','https://doi.org/10.1038/s41559-021-01652-4','Regional unterschiedliche Sterblichkeit'],
-['Cohn, S. K. (2007): The Black Death and the Burning of Jews. Past &amp; Present 196, 3–36.','https://doi.org/10.1093/pastj/gtm005','Verfolgungen 1348–1351, Anschuldigungen, Fragen nach Tätern und Motiven'],
-['Tognotti, E. (2013): Lessons from the History of Quarantine, from Plague to Influenza A. Emerging Infectious Diseases 19(2), 254–259.','https://doi.org/10.3201/eid1902.120312','Ausbreitung ab Sizilien, Quarantäne 1377/1423, Stigmatisierung'],
-['Brown University, The Decameron Web: Treatise of the Paris Consilium (Oktober 1348).','https://webhelper.brown.edu/decameron/plague/causes/treatise.php','Pariser Gutachten, Miasma und Astrologie'],
-['Universität Münster, Religion und Politik: Verschwörungstheorien als Elitenkritik (Schwerpunkt Epidemien).','https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/schwerpunkte/epidemien/06_thema_verschwoerung.html','Bullen Clemens’ VI. und ihre geringe Wirkung'],
-['World Health Organization: Plague – Fact sheet.','https://www.who.int/news-room/fact-sheets/detail/plague','Heutiges Wissen: Formen, Letalität, Behandlung, Isolation'],
-['Robert Koch-Institut: RKI-Ratgeber Pest.','https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Pest.html','Erreger, Therapie heute'],
-['WHO (23.09.2020): COVID-19 pandemic: countries urged to take stronger action to stop spread of harmful information.','https://www.who.int/news/item/23-09-2020-covid-19-pandemic-countries-urged-to-take-stronger-action-to-stop-spread-of-harmful-information','Begriff „Infodemie“, Stigmatisierung, COVID-19 als Viruserkrankung'],
-['Universität Tübingen (15.06.2022): Origins of the Black Death identified (Pressemitteilung).','https://uni-tuebingen.de/en/university/news-and-publications/press-release/origins-of-the-black-death-identified/','Zeitraum 1346–1353, Schiffsweg 1347, „Zweite Pandemie“']];
-
-$('#c1').innerHTML=C1.map(c=>`<article class="card"><div class="bar"></div><h3>${c[0]}</h3><p>${c[1]}</p></article>`).join('');
-$('#c3').innerHTML=F.map((c,i)=>`<article class="card"><div class="bar"></div><p class="lb">Erkenntnis ${i+1}</p><h3>${c[0]}</h3><p>${c[1]}</p></article>`).join('');
-$('#src').innerHTML=S.map((s,i)=>`<li><span class="no">[${i+1}]</span><a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a><small>Verwendet für: ${s[2]}</small></li>`).join('');
-
-const tl=$('#tl'),tp=$('#tp');
-T.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='st';b.setAttribute('aria-pressed','false');b.innerHTML=`${s.y}<small>${s.l}</small>`;b.onclick=()=>show(i);tl.appendChild(b)});
-function show(i){[...tl.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const s=T[i];tp.innerHTML=`<span class="tag">${s.g}</span><h3>${s.y}: ${s.h}</h3><p>${s.d}</p>`}
-show(1);
-
-$('#c2').innerHTML=R.map((r,i)=>`<article class="card"><button class="rb" type="button" aria-expanded="false" aria-controls="r${i}"><span class="n">0${i+1}</span><h3>${r.t}</h3><p>${r.s}</p><span class="pl" aria-hidden="true">+</span></button><div class="rd" id="r${i}" hidden>${r.d}</div></article>`).join('');
-document.querySelectorAll('.rb').forEach(b=>b.onclick=()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);document.getElementById(b.getAttribute('aria-controls')).hidden=o});
-
-const segs=document.querySelectorAll('.seg button');
-function cmp(e){segs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.e===e));$('#cmp').innerHTML=D.map(r=>`<div class="row"><div class="card"><p class="lb">${r[0]}</p><p>${e==='d'?r[1]:r[2]}</p><div class="gr"><b>Grenze des Vergleichs:</b> ${r[3]}</div></div></div>`).join('')}
-segs.forEach(b=>b.onclick=()=>cmp(b.dataset.e));cmp('d');
-
-const els=document.querySelectorAll('.rv');
-if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});els.forEach(e=>io.observe(e))}else els.forEach(e=>e.classList.add('in'));
-</script>
-</body>
-</html>
+<section id="quellen"><div class="k">Quellenverzeichnis</div><h2>Verwendete Quellen</h2><p style="color:var(--mu)">Die Zahlen in eckigen Klammern verweisen auf diese Liste. Abrufdatum aller Links: 17.12.2026.</p><ol class="src"><li id="q1"><span>Spyrou, M. A. et al. (2022): The source of the Black Death in fourteenth-century central Eurasia. Nature.</span> <a href="https://doi.org/10.1038/s41586-022-04800-3" target="_blank" rel="noopener">https://doi.org/10.1038/s41586-022-04800-3</a></li><li id="q2"><span>Max-Planck-Gesellschaft (2022): Origins of the Black Death identified.</span> <a href="https://www.mpg.de/18778852/origins-of-the-black-death-identified" target="_blank" rel="noopener">https://www.mpg.de/18778852/origins-of-the-black-death-identified</a></li><li id="q3"><span>Science News (2022): Ancient bacterial DNA hints Europe’s Black Death started in Central Asia (mit Einordnung von N. Stenseth).</span> <a href="https://www.sciencenews.org/article/plague-black-death-ancient-dna-bacteria-europe-origin-asia" target="_blank" rel="noopener">https://www.sciencenews.org/article/plague-black-death-ancient-dna-bacteria-europe-origin-asia</a></li><li id="q4"><span>Alfani, G. & Murphy, T. E. (2017): Plague and Lethal Epidemics in the Pre-Industrial World. Journal of Economic History, Cambridge University Press.</span> <a href="https://www.cambridge.org/core/journals/journal-of-economic-history/article/plague-and-lethal-epidemics-in-the-preindustrial-world/1D2D564AD8560ABACAF9D81A65F27CED" target="_blank" rel="noopener">https://www.cambridge.org/core/journals/journal-of-economic-history/article/plague-and-lethal-epidemics-in-the-preindustrial-world/1D2D564AD8560ABACAF9D81A65F27CED</a></li><li id="q5"><span>Alfani, G.: Pandemics and asymmetric shocks: evidence from the history of plague in Europe and the Mediterranean. Bocconi University.</span> <a href="https://voices.uchicago.edu/lexiconproject/files/2021/10/alfani_asymmetric-1.pdf" target="_blank" rel="noopener">https://voices.uchicago.edu/lexiconproject/files/2021/10/alfani_asymmetric-1.pdf</a></li><li id="q6"><span>Burmeister, K. H.: Die Judenverfolgungen anlässlich der Pest von 1348/49 (Reihe „Der Schwarze Tod“). Jüdisches Museum Göppingen, ISBN 3-933844-29-0.</span> <a href="https://edjewnet.de/download/5_Burmeister_DerSchwarzeTod.pdf" target="_blank" rel="noopener">https://edjewnet.de/download/5_Burmeister_DerSchwarzeTod.pdf</a></li><li id="q7"><span>Gutmann: Die jüdische Gemeinde Offenburg und die Pogrome 1348/49. Badische Landesbibliothek Karlsruhe (regionalia).</span> <a href="https://regionalia.blb-karlsruhe.de/files/20680/BLB_Gutmann_Juedische_Gemeinde_Offenburg.pdf" target="_blank" rel="noopener">https://regionalia.blb-karlsruhe.de/files/20680/BLB_Gutmann_Juedische_Gemeinde_Offenburg.pdf</a></li><li id="q8"><span>Hildenbrand: Juden in Haslach. Badische Landesbibliothek Karlsruhe (regionalia).</span> <a href="https://regionalia.blb-karlsruhe.de/files/18248/BLB_Hildenbrand_Juden_Haslach.pdf" target="_blank" rel="noopener">https://regionalia.blb-karlsruhe.de/files/18248/BLB_Hildenbrand_Juden_Haslach.pdf</a></li><li id="q9"><span>The National Archives (UK): Plague – The Statute of Labourers, 1351 (C 74/1).</span> <a href="https://beta.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/early-modern/plague" target="_blank" rel="noopener">https://beta.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/early-modern/plague</a></li><li id="q10"><span>Statute of Laborers, 1351. Fordham University, Internet Medieval Sourcebook (Quellentext).</span> <a href="https://sourcebooks.web.fordham.edu/seth/statute-labourers.asp" target="_blank" rel="noopener">https://sourcebooks.web.fordham.edu/seth/statute-labourers.asp</a></li><li id="q11"><span>Claridge, J. et al.: Wages and labour relations after the Black Death. LSE Economic History Working Paper 360.</span> <a href="https://www.lse.ac.uk/asset-library/information/wp360.pdf" target="_blank" rel="noopener">https://www.lse.ac.uk/asset-library/information/wp360.pdf</a></li><li id="q12"><span>Blazina Tomić, Z. & Blazina, V. (2015): Expelling the Plague. The Health Office and the Implementation of Quarantine in Dubrovnik, 1377–1533. McGill-Queen’s University Press.</span> <a href="https://www.jstor.org/stable/j.ctt14jxt9r" target="_blank" rel="noopener">https://www.jstor.org/stable/j.ctt14jxt9r</a></li><li id="q13"><span>NPR (6.7.2021): How A Medieval City Dealing With The Black Death Invented Quarantine.</span> <a href="https://www.npr.org/2021/07/06/1012490871/how-a-medieval-city-dealing-with-the-black-death-invented-quarantine" target="_blank" rel="noopener">https://www.npr.org/2021/07/06/1012490871/how-a-medieval-city-dealing-with-the-black-death-invented-quarantine</a></li><li id="q14"><span>Stadt Köln (7.11.2024): Rede zum Europäischen Handwerkspreis (zitiert das Schreiben des Kölner Rats an Straßburg vom 12.1.1349).</span> <a href="https://www.stadt-koeln.de/mediaasset/content/pdf-ob/reden/2024/11/r_241107_europaeischer_handwerkspreis_2024.pdf" target="_blank" rel="noopener">https://www.stadt-koeln.de/mediaasset/content/pdf-ob/reden/2024/11/r_241107_europaeischer_handwerkspreis_2024.pdf</a></li><li id="q15"><span>Wikipedia: Persecution of Jews during the Black Death (Sekundärquelle, nur ergänzend).</span> <a href="https://en.wikipedia.org/wiki/Persecution_of_Jews_during_the_Black_Death" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Persecution_of_Jews_during_the_Black_Death</a></li><li id="q16"><span>Lehrmaterial „Plagued by dear labour“ (Literaturübersicht u. a. zu G. Clark), CERGE-EI.</span> <a href="https://home.cerge-ei.cz/pstankov/teaching/aubg/ehist/f14/handouts/2014_09_Plagued_by_dear_labour.pdf" target="_blank" rel="noopener">https://home.cerge-ei.cz/pstankov/teaching/aubg/ehist/f14/handouts/2014_09_Plagued_by_dear_labour.pdf</a></li><li id="q17"><span>Wikipedia: Statute of Labourers 1351 (Sekundärquelle, nur ergänzend).</span> <a href="https://en.wikipedia.org/wiki/Statute_of_Labourers_1351" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Statute_of_Labourers_1351</a></li></ol></section>
+<footer>Geschichte-Forschungsprojekt Klasse 11 · Anton, Robert, Joshua · Abgabe 18.12.2026</footer></main></body></html>
